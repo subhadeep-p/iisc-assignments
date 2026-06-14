@@ -1,0 +1,32 @@
+# Core LLM / orchestration
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-text-splitters
+langgraph
+
+# RAG: embeddings + vector store
+langchain-huggingface
+sentence-transformers
+langchain-pinecone
+pinecone
+
+# PostgreSQL
+psycopg2-binary
+
+# PDF loader (only needed if the Pinecone index must be rebuilt)
+pymupdf
+
+# API + UI (Part B)
+fastapi
+uvicorn[standard]
+streamlit
+requests
+pydantic
+
+# Config
+python-dotenv
+
+# NOTE: install CPU-only torch FIRST to avoid the multi-GB CUDA wheel:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
